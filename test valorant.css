@@ -1,0 +1,186 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(241, 203, 233);
+    transition: all 0.4s ease-in-out; /*ajoute des secondes sur la transi*/
+}
+
+body.dark {
+    background-color: rgb(50, 3, 40);
+    color :white;
+    transition: all 0.4s ease-in-out;/*ajoute des secondes sur la transi*/
+}
+
+header{
+    width: 100%;
+}
+.logo-valorant{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    gap: 15px;
+    transition: all 0.4s ease-in-out;/*ajoute des secondes sur la transi*/
+
+}
+
+nav button{
+    background-color: #f1cbe9;
+    border: 1px solid black;
+    border-radius: 8px ; /*arrondi des coins*/
+    padding: 8px 18px; /*espace a l'interieur haut 8px droite 18px*/
+    font-weight: bold; /*gras*/
+    cursor: pointer; /*changement de curseur quand passage dessus*/
+    gap: 20px;
+    text-decoration: none;
+    transition: all 0.4s ease-in-out;/*ajoute des secondes sur la transi*/
+}
+
+
+body.dark nav button, /*ajouter le .dark pour changer la couleur que si on clique sur le "dark"*/
+body.dark nav a {
+    background-color: rgb(56, 5, 48); /*change la couleur du fond*/
+    color: white; /*change la couleur du texte*/
+    border: 1px solid white; /*change la couleur des bordures*/
+}
+
+
+
+.explications h2{
+    border-bottom: 2px solid black; /*mettre une ligne en dessous du titre*/
+    transition: all 0.4s ease-in-out;/*ajoute des secondes sur la transi*/
+}
+
+body.dark .explications h2 {
+    border-bottom: 2px solid white; /*mettre une ligne en dessous du titre*/
+    transition: all 0.4s ease-in-out;/*ajoute des secondes sur la transi*/
+}
+
+nav a{
+    background-color: rgb(241, 203, 233);
+    border: 1px solid black;
+    border-radius: 8px ; /*arrondi des coins*/
+    padding: 8px 18px; /*espace a l'interieur haut 8px droite 18px*/
+    font-weight: bold; /*gras*/
+    cursor: pointer; /*changement de curseur quand passage dessus*/
+    gap: 20px;
+    text-decoration: none;
+} 
+
+nav a:hover{
+    background-color: rgb(158, 152, 152);
+}
+
+.en-tete{
+    display: flex; /*active le flex pour aligner*/
+    justify-content: center;
+    align-items: center;
+    padding: 30px 60px;
+}
+
+.en-tete{
+    display: flex;
+    justify-content: center;
+    width : auto; /*changer la taille de la bannière*/
+    height: auto;
+    object-fit: cover;
+}
+
+.explications{
+    font-size: large;
+    width: 45%;
+    margin-left: 40px;
+
+}
+
+.principal{
+    display: flex;
+    justify-content: center;
+}
+
+.perso{
+    width: 500px;
+    height: auto;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 80px;
+    border-radius: 8px;
+}
+
+
+
+.explications h2{
+    border-bottom: 2px solid black;
+    padding-bottom: 5px; /*espace entre lignes*/
+    margin-bottom:  15px; /*laisser de l'espace pour evite r que le paragraphe soit collé au titre*/
+
+}
+
+.explications p{
+    margin-bottom: 12px;
+}
+
+
+.burger {
+    font-size: 22px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;/*changer le curseur quand on passe dessus */
+}
+
+.menu {
+    position: fixed;/*reste fixé sur l'ecran meme en scroll*/
+    top: 0; /*en haut de la page*/
+    left: -220px;
+    width: 200px;
+    height: 100%;
+    background-color: rgb(241, 203, 233);
+    display: flex;
+    flex-direction: column;
+    padding: 80px 15px;
+    gap: 15px;
+    transition: left 0.4s ease;/*ajoute des secondes sur la transi*/
+}
+
+
+.menu.open{
+    left: 0; /*menu ouvert*/
+}
+
+
+.menu a{
+    text-decoration: none; /*enleve le souligné*/
+    font-weight: bold;/*texte en gras*/
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid black;
+    color: black;
+    background-color: rgb(241, 203, 233);
+    transition: background-color 0.3s ease;/*ajoute des secondes sur la transi*/
+}
+
+.menu a:hover {
+    background-color: antiquewhite;
+}
+
+body.dark .menu{
+    background-color: rgb(50, 3, 48);
+}
+
+
+body.dark .menu a{
+    background-color: rgb(50, 3, 48);
+    color: white;
+    border: 1px solid white;
+
+}
